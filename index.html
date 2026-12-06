@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hisaab Kitaab: free, private expense tracker for Android</title>
+<meta name="description" content="Hisaab Kitaab is a free expense tracker for Android. It shows where your money went, keeps track of bills, subscriptions and friends who owe you. No ads. No internet permission. Your data stays on your phone.">
+<meta property="og:title" content="Hisaab Kitaab: free, private expense tracker">
+<meta property="og:description" content="See where your money went. No ads. No internet permission. Your data stays on your phone.">
+<meta property="og:image" content="img/og-image.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/favicon-64.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+  :root { --bg:#f4f6fb; --card:#fff; --text:#13203a; --muted:#52607a; --accent:#013895; --orange:#f98800; --line:#dde3ef; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0e1424; --card:#161e33; --text:#e8ecf6; --muted:#9aa7c2; --accent:#7fb0ff; --line:#27314d; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  a { color:var(--accent); }
+  .wrap { max-width:1000px; margin:0 auto; padding:0 18px; }
+  header.top { display:flex; align-items:center; justify-content:space-between; padding:14px 0; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:1.15rem; color:var(--text); text-decoration:none; }
+  .brand img { width:38px; height:38px; border-radius:10px; }
+  nav a { margin-left:16px; text-decoration:none; font-size:.95rem; }
+  .hero { background:linear-gradient(135deg,#002a73,#0a5fd0); color:#fff; border-radius:0 0 28px 28px; }
+  .hero .wrap { display:flex; flex-wrap:wrap; align-items:center; gap:28px; padding-top:34px; padding-bottom:44px; }
+  .hero .copy { flex:1 1 360px; }
+  .hero h1 { font-size:2.3rem; line-height:1.15; margin:0 0 12px; }
+  .hero p { font-size:1.1rem; margin:0 0 18px; color:#dbe7ff; }
+  .hero .shot { flex:0 1 260px; margin:0 auto; }
+  .hero .shot img { width:100%; display:block; border-radius:26px; box-shadow:0 18px 40px rgba(0,0,0,.35); }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 20px; }
+  .chip { background:rgba(255,255,255,.16); border-radius:999px; padding:5px 13px; font-size:.92rem; }
+  .btn { display:inline-block; background:var(--orange); color:#fff; font-weight:700; padding:12px 22px; border-radius:999px; text-decoration:none; }
+  .btn.ghost { background:transparent; border:2px solid #fff; margin-left:8px; }
+  .note { font-size:.9rem; color:#c5d6f7; margin-top:10px; }
+  section { padding:36px 0 6px; }
+  h2 { color:var(--accent); font-size:1.6rem; margin:0 0 6px; }
+  .lead { color:var(--muted); margin:0 0 18px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 20px; }
+  .card h3 { margin:0 0 6px; font-size:1.05rem; }
+  .card p { margin:0; color:var(--muted); font-size:.97rem; }
+  .ico { font-size:1.6rem; }
+  .shots { display:flex; gap:14px; overflow-x:auto; padding:6px 2px 14px; scroll-snap-type:x mandatory; }
+  .shots img { height:420px; border-radius:20px; border:1px solid var(--line); scroll-snap-align:start; flex:0 0 auto; }
+  details { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin:10px 0; }
+  summary { cursor:pointer; font-weight:600; }
+  details p { margin:8px 0 0; color:var(--muted); }
+  footer { margin-top:44px; padding:26px 0 40px; border-top:1px solid var(--line); color:var(--muted); font-size:.93rem; }
+  @media (max-width:560px) { .hero h1 { font-size:1.8rem; } nav { display:none; } .shots img { height:340px; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap" style="padding-top:0;padding-bottom:0">
+    <div class="top" style="display:flex;width:100%;align-items:center;justify-content:space-between;padding:14px 0">
+      <a class="brand" href="#" style="color:#fff"><img src="img/logo-192.png" alt="Hisaab Kitaab logo">Hisaab Kitaab</a>
+      <nav><a href="#features" style="color:#fff">Features</a><a href="#privacy" style="color:#fff">Privacy</a><a href="#faq" style="color:#fff">FAQ</a><a href="#contact" style="color:#fff">Contact</a></nav>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="copy">
+      <h1>Know where your money went, without typing it all in.</h1>
+      <p>Hisaab Kitaab is a free expense tracker for Android, made for India. See your spending, bills, subscriptions and the money friends owe you in one clear place.</p>
+      <div class="chips"><span class="chip">No ads</span><span class="chip">No internet permission</span><span class="chip">Data stays on your phone</span><span class="chip">English, Hindi, Marathi</span></div>
+      <a class="btn" href="#get">Get the app</a><a class="btn ghost" href="#features">See what it does</a>
+      <div class="note">Free on Google Play.</div>
+    </div>
+    <div class="shot"><img src="img/phone-home.jpg" alt="Hisaab Kitaab home screen showing total spent this month"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="features">
+    <h2>What it does for you</h2>
+    <p class="lead">Everything in one app, nothing to sign up for.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">📊</div><h3>See where your money went</h3><p>A clear view of this month's spending, split by category, with a weekly insight you can share.</p></div>
+      <div class="card"><div class="ico">💸</div><h3>Bank and UPI payments, sorted</h3><p>Your payments appear as a tidy list without you typing each one. You can always add or fix an entry by hand.</p></div>
+      <div class="card"><div class="ico">💳</div><h3>Credit card bills</h3><p>See what is due, and when you have paid, the bill shows as paid. You can also mark it yourself.</p></div>
+      <div class="card"><div class="ico">🔁</div><h3>Subscriptions and renewals</h3><p>Spot the things you pay for again and again, get a reminder before a renewal, and see what they cost you in a year.</p></div>
+      <div class="card"><div class="ico">🎯</div><h3>Budgets and goals</h3><p>Set a monthly limit and get a warning before you cross it. Save towards what matters.</p></div>
+      <div class="card"><div class="ico">🤝</div><h3>Split with friends</h3><p>Note money you gave or owe, set when it should come back, and send a polite reminder on WhatsApp.</p></div>
+      <div class="card"><div class="ico">🗓️</div><h3>Bills and EMIs</h3><p>Keep track of what is coming up so nothing surprises you at month end.</p></div>
+      <div class="card"><div class="ico">🌐</div><h3>Your language</h3><p>Use it in English, Hindi or Marathi.</p></div>
+    </div>
+  </section>
+
+  <section id="screens">
+    <h2>A look inside</h2>
+    <p class="lead">Sample data only.</p>
+    <div class="shots">
+      <img src="img/phone-home.jpg" alt="Home screen">
+      <img src="img/phone-transactions.jpg" alt="Transactions list">
+      <img src="img/phone-insights.jpg" alt="Insights screen">
+      <img src="img/phone-disclosure.jpg" alt="Clear explanation shown before any permission is asked">
+    </div>
+  </section>
+
+  <section id="privacy">
+    <h2>Private by design</h2>
+    <p class="lead">Your money is your business.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">🚫</div><h3>No ads</h3><p>No advertisers, no trackers.</p></div>
+      <div class="card"><div class="ico">📵</div><h3>No internet permission</h3><p>The app is not allowed to go online, so your data cannot leave your phone.</p></div>
+      <div class="card"><div class="ico">🔒</div><h3>You stay in control</h3><p>Permissions are optional and explained before they are asked. You can delete your data any time.</p></div>
+    </div>
+    <p style="margin-top:14px">Read the full <a href="https://hisaabkitaabhelp.github.io/hisaabkitaab-privacy/">privacy policy</a>.</p>
+  </section>
+
+  <section id="get">
+    <h2>Get Hisaab Kitaab</h2>
+    <div class="card">
+      <p style="color:var(--text)">Free for Android. The Google Play link will be here soon. Meanwhile, search <strong>Hisaab Kitaab</strong> on Google Play once it is live.</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>Questions</h2>
+    <details><summary>Is it really free?</summary><p>Yes, the app is free to use and has no ads.</p></details>
+    <details><summary>Does it need an account or the internet?</summary><p>No account and no internet. It works fully on your phone.</p></details>
+    <details><summary>Where is my data stored?</summary><p>Only on your phone. Nothing is sent to us or to anyone else.</p></details>
+    <details><summary>Can I fix or add entries myself?</summary><p>Yes. You can add, edit or delete any entry whenever you like.</p></details>
+    <details><summary>Which phones does it work on?</summary><p>Android phones. It is made for people in India.</p></details>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Questions, ideas or feedback: <a href="mailto:hisaabkitaab.help@gmail.com">hisaabkitaab.help@gmail.com</a>. You can also find us on <a href="https://www.youtube.com/@HisaabKitaabHelp">YouTube</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Hisaab Kitaab · Free expense tracker for Android · <a href="https://hisaabkitaabhelp.github.io/hisaabkitaab-privacy/">Privacy policy</a></div>
+</footer>
+</body>
+</html>
